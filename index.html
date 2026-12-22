@@ -1459,6 +1459,15 @@
           <button type="button" class="tab-btn" role="tab" id="tab-business" aria-selected="false" aria-controls="phrase-panel" data-category="business">
             Casual Business &amp; Networking
           </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-streetfood" aria-selected="false" aria-controls="phrase-panel" data-category="streetfood">
+            Ordering Street Food &amp; Drinks
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-market" aria-selected="false" aria-controls="phrase-panel" data-category="market">
+            Market Bargaining &amp; Shopping
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-slang" aria-selected="false" aria-controls="phrase-panel" data-category="slang">
+            Hanoi &amp; Thái Nguyên Local Slang
+          </button>
         </div>
 
         <div class="phrasebook-toolbar">
@@ -1545,7 +1554,7 @@
         <div class="quiz-wrap">
           <div class="quiz-top-bar">
             <div class="quiz-stats" id="quiz-stats">
-              Card <span id="quiz-current">1</span> of <span id="quiz-total">8</span> • <strong id="quiz-mastered">0 mastered</strong>
+              Card <span id="quiz-current">1</span> of <span id="quiz-total">13</span> • <strong id="quiz-mastered">0 mastered</strong>
             </div>
             <div class="dir-toggle" role="group" aria-label="Flashcard direction">
               <button type="button" class="dir-btn is-active" id="dir-vn-en" aria-pressed="true">VN → EN</button>
@@ -1752,6 +1761,165 @@
               tip: 'Both “dành” and “gian” start with a soft Hanoi “z” sound—flowing right into each other.'
             }
           ]
+        },
+        streetfood: {
+          label: 'Street Food & Drinks',
+          items: [
+            {
+              vn: 'Cô ơi, quán mình có món gì ngon nhất ạ?',
+              en: 'Excuse me, what’s the best dish at your stall?',
+              phonetic: 'cô ơi, quán mình có món zì ngon nhất ạ?',
+              tip: 'Call older female vendors “cô ơi” in Hanoi. “Gi” in gì sounds like a soft “z” (“zì”).'
+            },
+            {
+              vn: 'Cho cháu một cốc trà đá nhé.',
+              en: 'One glass of iced tea, please.',
+              phonetic: 'cho cháu một cốc chà đá nhé',
+              tip: 'Hanoi says “cốc” for a drinking glass (vs. Southern “ly”), and “tr” in trà softens to “ch” (“chà đá”).'
+            },
+            {
+              vn: 'Bát này cho ít cay, không ớt giúp em nhé.',
+              en: 'Make this bowl mild, no chili please.',
+              phonetic: 'bát này cho ít cay, không ớt zúp em nhé',
+              tip: '“Bát” is Northern for bowl, “không ớt” clearly means no chili, and “giúp” sounds like “zúp”.'
+            },
+            {
+              vn: 'Cho mình một suất bún chả mang về.',
+              en: 'One serving of bún chả to go, please.',
+              phonetic: 'cho mình một suất bún chả mang về',
+              tip: 'Hanoi uses “suất” for a single portion/serving and “mang về” for takeaway.'
+            },
+            {
+              vn: 'Em ơi, cho thêm giấy ăn với nước chấm ạ.',
+              en: 'Excuse me, could we get more napkins and dipping sauce?',
+              phonetic: 'em ơi, cho thêm zấy ăn với nước chấm ạ',
+              tip: '“Giấy” (paper/napkin) starts with a Hanoi “z” (“zấy”), and keep “v” crisp in với.'
+            },
+            {
+              vn: 'Ngon quá đi mất, đúng chuẩn vị Hà Nội!',
+              en: 'So delicious, authentic Hanoi flavor!',
+              phonetic: 'ngon quá đi mất, đúng chuẩn vị Hà Nội',
+              tip: '“Ngon quá!” is the quickest way to praise a street stall. Keep the hard “đ” in đi, đúng, and “ch” in chuẩn.'
+            },
+            {
+              vn: 'Cô ơi, tính tiền giúp cháu hết bao nhiêu ạ?',
+              en: 'Excuse me, could I get the bill—how much is it total?',
+              phonetic: 'cô ơi, tính tiền zúp cháu hết bao nhiêu ạ?',
+              tip: 'Pair “cô” with “cháu” to sound polite and warm at family-run Hanoi street stalls.'
+            },
+            {
+              vn: 'Cho mình một cốc nước mía ít đá nhé.',
+              en: 'One glass of sugarcane juice with less ice, please.',
+              phonetic: 'cho mình một cốc nước mía ít đá nhé',
+              tip: 'Useful summer order: “ít đá” = less ice, “không đá” = no ice. Keep “đ” firm and crisp.'
+            }
+          ]
+        },
+        market: {
+          label: 'Market & Shopping',
+          items: [
+            {
+              vn: 'Cô ơi, áo này bao nhiêu tiền ạ?',
+              en: 'Excuse me, how much is this shirt?',
+              phonetic: 'cô ơi, áo này bao nhiêu tiền ạ?',
+              tip: '“Bao nhiêu tiền?” is the essential market phrase. Ending with “ạ” keeps bargaining friendly.'
+            },
+            {
+              vn: 'Ôi, đắt quá cô ơi! Có rẻ hơn không ạ?',
+              en: 'Oh, that’s too expensive! Is there a cheaper one?',
+              phonetic: 'ôi, đắt quá cô ơi! có zẻ hơn không ạ?',
+              tip: 'Say “đắt quá” with a smile. In Hanoi, “r” in rẻ (cheap) sounds like a soft “z” (“zẻ”).'
+            },
+            {
+              vn: 'Bớt chút đi cô, khách quen mà!',
+              en: 'Take a little off the price—I’m a regular!',
+              phonetic: 'bớt chút đi cô, khách quen mà!',
+              tip: 'Friendly Hanoi market charm: “bớt chút đi” asks gently for a small discount.'
+            },
+            {
+              vn: 'Chị có size nhỏ hơn không ạ?',
+              en: 'Do you have a smaller size?',
+              phonetic: 'chị có sai nhỏ hơn không ạ?',
+              tip: 'Younger locals readily understand “size” as well as “cỡ”. Keep “nhỏ” dipping low on the hỏi tone.'
+            },
+            {
+              vn: 'Cái này hơi chật, cho em thử cỡ to hơn nhé.',
+              en: 'This is a bit tight, let me try a larger size.',
+              phonetic: 'cái này hơi chật, cho em thử cỡ to hơn nhé',
+              tip: 'Northern Vietnamese uses “to” for big/large (vs. Southern “bự”). “Cỡ” takes the broken rising ngã tone.'
+            },
+            {
+              vn: 'Cháu lấy hai cái, chị giảm giá cho cháu nhé.',
+              en: 'I’ll take two—could you give me a discount?',
+              phonetic: 'cháu lấy hai cái, chị zảm zá cho cháu nhé',
+              tip: 'Both words in “giảm giá” (discount) start with “gi” → “z” in Hanoi (“zảm zá”).'
+            },
+            {
+              vn: 'Em xem thôi ạ, cảm ơn chị nhiều.',
+              en: 'I’m just looking, thank you very much.',
+              phonetic: 'em sem thôi ạ, cảm ơn chị nhiều',
+              tip: '“X” in xem sounds like a clean “s” (“sem”). Polite way to browse without pressure.'
+            },
+            {
+              vn: 'Mình chuyển khoản được không hay trả tiền mặt?',
+              en: 'Can I pay by bank transfer/QR or cash?',
+              phonetic: 'mình chuyển khoản được không hay chả tiền mặt?',
+              tip: 'VietQR (“chuyển khoản”) is accepted almost everywhere. In Hanoi, “tr” in trả sounds like “ch” (“chả”).'
+            }
+          ]
+        },
+        slang: {
+          label: 'Hanoi & Thái Nguyên Slang',
+          items: [
+            {
+              vn: 'Đồ này xịn sò quá đi!',
+              en: 'This stuff is so cool / fancy!',
+              phonetic: 'đồ này sịn sò quá đi!',
+              tip: 'Everyday Northern slang for anything high-quality, stylish, or legit. Keep “x” and “s” both crisp like “s”.'
+            },
+            {
+              vn: 'Cuối tuần đi trà chanh chém gió không?',
+              en: 'Want to hang out over lemon tea and chat this weekend?',
+              phonetic: 'cuối tuần đi chà chanh chém zó không?',
+              tip: '“Trà chanh chém gió” is the iconic Hanoi sidewalk hangout. Note “trà” → “chà” and “gió” → “zó”.'
+            },
+            {
+              vn: 'Thôi đừng chém gió nữa ông ơi!',
+              en: 'Stop exaggerating / bragging, man!',
+              phonetic: 'thôi đừng chém zó nữa ông ơi!',
+              tip: '“Chém gió” (literally “slice the wind”) means chatting casually, joking, or playfully exaggerating.'
+            },
+            {
+              vn: 'Quán bún đậu này đỉnh của chóp luôn!',
+              en: 'This bún đậu spot is truly top-notch!',
+              phonetic: 'quán bún đậu này đỉnh của chóp luôn!',
+              tip: '“Đỉnh của chóp” literally means “peak of the peak”—used for anything that’s the absolute best.'
+            },
+            {
+              vn: 'Vãi thật, hôm nay Hà Nội nóng thế!',
+              en: 'Whoa, crazy how hot Hanoi is today!',
+              phonetic: 'vãi thật, hôm nay Hà Nội nóng thế!',
+              tip: 'Casual slang with close friends meaning “wow / crazy”. Keep “v” crisp and nail the broken-rising ngã tone on “vãi”.'
+            },
+            {
+              vn: 'Cuối tuần làm ấm chè Tân Cương nhé!',
+              en: 'Let’s brew a pot of Tân Cương tea this weekend!',
+              phonetic: 'cuối tuần làm ấm chè Tân Cương nhé!',
+              tip: 'Tân Cương (Thái Nguyên) is famous for green tea. Locals call loose-leaf green tea “chè” (not “trà”).'
+            },
+            {
+              vn: 'Chè Thái Nguyên này tiền chát hậu ngọt.',
+              en: 'This Thái Nguyên tea starts brisk and finishes sweet.',
+              phonetic: 'chè Thái Nguyên này tiền chát hậu ngọt',
+              tip: 'Classic local tasting compliment! “Chè” is Northern home-style green tea; “hậu ngọt” means a sweet lingering aftertaste.'
+            },
+            {
+              vn: 'Nước chè xanh đặc thế này mới đã!',
+              en: 'Green tea this rich and strong really hits the spot!',
+              phonetic: 'nước chè sanh đặc thế này mới đã!',
+              tip: '“Nước chè xanh” is the fresh green tea served at roadside stalls in Hanoi & Thái Nguyên; “đã” means deeply satisfying.'
+            }
+          ]
         }
       };
 
@@ -1907,7 +2075,12 @@
         { vn: 'Em ơi, tính tiền nhé!', en: 'Excuse me, the check please!', phonetic: 'em ơi, tính tiền nhé!', tip: 'Friendly way to ask for the bill.', cat: 'Ordering Food' },
         { vn: 'Quán mình có món gì ngon nhất ạ?', en: 'What is the best dish here?', phonetic: 'quán mình có món zì ngon nhất ạ?', tip: '“gi” in gì sounds like “z”.', cat: 'Ordering Food' },
         { vn: 'Rất vui được gặp anh chị hôm nay.', en: 'Very nice to meet you today.', phonetic: 'zất vui được gặp anh chị hôm nay', tip: 'Keep “v” crisp in vui; “rất” → “zất”.', cat: 'Business' },
-        { vn: 'Lúc nào rảnh mình đi cà phê trao đổi nhé.', en: 'Whenever you’re free, let’s grab coffee and chat.', phonetic: 'lúc nào zảnh mình đi cà phê chao đổi nhé', tip: '“rảnh” → “zảnh”, “trao” → “chao”.', cat: 'Business' }
+        { vn: 'Lúc nào rảnh mình đi cà phê trao đổi nhé.', en: 'Whenever you’re free, let’s grab coffee and chat.', phonetic: 'lúc nào zảnh mình đi cà phê chao đổi nhé', tip: '“rảnh” → “zảnh”, “trao” → “chao”.', cat: 'Business' },
+        { vn: 'Cho cháu một cốc trà đá nhé.', en: 'One glass of iced tea, please.', phonetic: 'cho cháu một cốc chà đá nhé', tip: 'Hanoi says “cốc” for glass; “trà” softens to “chà”.', cat: 'Street Food & Drinks' },
+        { vn: 'Ôi, đắt quá cô ơi! Có rẻ hơn không ạ?', en: 'Oh, that’s too expensive! Is there a cheaper one?', phonetic: 'ôi, đắt quá cô ơi! có zẻ hơn không ạ?', tip: '“rẻ” (cheap) starts with a soft “z” in Hanoi.', cat: 'Market & Shopping' },
+        { vn: 'Bớt chút đi cô, khách quen mà!', en: 'Take a little off the price—I’m a regular!', phonetic: 'bớt chút đi cô, khách quen mà!', tip: 'Friendly Northern phrase for asking for a small discount.', cat: 'Market & Shopping' },
+        { vn: 'Cuối tuần đi trà chanh chém gió không?', en: 'Want to hang out over lemon tea and chat this weekend?', phonetic: 'cuối tuần đi chà chanh chém zó không?', tip: '“trà” → “chà”, “gió” → “zó”; iconic Hanoi hangout.', cat: 'Local Slang' },
+        { vn: 'Cuối tuần làm ấm chè Tân Cương nhé!', en: 'Let’s brew a pot of Tân Cương tea this weekend!', phonetic: 'cuối tuần làm ấm chè Tân Cương nhé!', tip: 'Thái Nguyên locals call green tea “chè” (not “trà”).', cat: 'Local Slang' }
       ];
 
       // State
